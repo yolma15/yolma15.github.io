@@ -1,39 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Projets - Mayol Carmès</title>
-  <meta name="description" content="Découvrez les projets web, design et audiovisuels de Mayol Carmès.">
-  <meta name="keywords" content="">
+  <title>Projets — Mayol Carmès | Développeur Web Full-Stack</title>
+  <meta name="description" content="Découvrez les réalisations web, design graphique, communication, audit et audiovisuel de Mayol Carmès, étudiant en 3ème année de BUT MMI à Lannion.">
+  <meta property="og:title" content="Projets — Mayol Carmès">
+  <meta property="og:description" content="Découvrez les projets web, design et audiovisuels de Mayol Carmès.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://yolma15.github.io/assets/img/photo.JPG">
 
   <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/favicon.svg" rel="icon" type="image/svg+xml">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Raleway:wght@500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: FolioOne
-  * Template URL: https://bootstrapmade.com/folioone-bootstrap-portfolio-website-template/
-  * Updated: Aug 23 2025 with Bootstrap v5.3.7
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
 </head>
 
 <body class="portfolio-page">
@@ -41,27 +35,27 @@
   <header id="header" class="header d-flex align-items-center light-background sticky-top">
     <div class="container position-relative d-flex align-items-center justify-content-between">
 
-      <!-- <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
-      <img src="assets/img/logo.webp" alt="">
-      <h1 class="sitename">FolioOne</h1> 
-    </a> -->
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <span class="sitename">Mayol<span>.</span></span>
+      </a>
 
-      <nav id="navmenu" class="navmenu">
+      <nav id="navmenu" class="navmenu" aria-label="Navigation principale">
         <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">Moi</a></li>
-          <li><a href="resume.html">CV & Compétences</a></li>
-          <li><a href="services.html">Passions</a></li>
+          <li><a href="index.html">Accueil</a></li>
           <li><a href="portfolio.html" class="active">Projets</a></li>
+          <li><a href="about.html">Moi</a></li>
+          <li><a href="resume.html">CV &amp; Compétences</a></li>
+          <li><a href="services.html">Passions</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="CV_MayolCarmes.pdf" download>Mon CV <i class="bi bi-download"></i></a></li>
+          <li><a href="CV_MayolCarmes.pdf" class="btn-cv-nav" download>Mon CV <i class="bi bi-download" aria-hidden="true"></i></a></li>
         </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list" aria-label="Ouvrir le menu"></i>
       </nav>
 
       <div class="header-social-links">
-        <a href="https://www.instagram.com/yolma15/" class="instagram" target="_blank"><i class="bi bi-instagram"></i></a>
-        <a href="https://www.linkedin.com/in/mayol-carm%C3%A8s/" class="linkedin" target="_blank"><i class="bi bi-linkedin"></i></a>
+        <a href="https://github.com/yolma15" class="github" target="_blank" rel="noopener noreferrer" aria-label="Profil GitHub de Mayol Carmès"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/mayol-carm%C3%A8s/" class="linkedin" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de Mayol Carmès"><i class="bi bi-linkedin"></i></a>
+        <a href="https://www.instagram.com/yolma15/" class="instagram" target="_blank" rel="noopener noreferrer" aria-label="Profil Instagram de Mayol Carmès"><i class="bi bi-instagram"></i></a>
       </div>
 
     </div>
@@ -74,17 +68,17 @@
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>Projets</h2>
-        <p>Explorez les réalisations concrètes qui témoignent de mon engagement et de ma vision.</p>
+        <h1>Projets</h1>
+        <p>Explorez mes réalisations concrètes en développement web, design graphique, communication et audiovisuel.</p>
       </div><!-- End Section Title -->
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
 
         <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
           <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
-            <li data-filter="*" class="filter-active">All</li>
+            <li data-filter="*" class="filter-active">Tous</li>
             <li data-filter=".filter-web">Web</li>
-            <li data-filter=".filter-design">Design</li>
+            <li data-filter=".filter-design">Design &amp; Com</li>
             <li data-filter=".filter-audiovisuel">Audiovisuel</li>
             <li data-filter=".filter-audit">Audit</li>
           </ul><!-- End Portfolio Filters -->
@@ -92,52 +86,112 @@
           <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-web">
-              <img src="assets/img/pikachu.jpg" class="img-fluid" alt="Site de Collection de Pokemon">
-              <div class="portfolio-info">
-                <h4>Site de Collection de Pokemon</h4>
-                <p>HTML / CSS / JS</p>
-                <a href="assets/img/pikachu.jpg" title="Site de Collection de Pokemon" data-gallery="portfolio-gallery-web" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              <div class="portfolio-card">
+                <div class="portfolio-img">
+                  <img src="assets/img/pikachu.jpg" class="img-fluid" alt="Site Web de collection de Pokémon" loading="lazy">
+                  <div class="portfolio-overlay">
+                    <a href="assets/img/pikachu.jpg" title="Site Web de collection de Pokémon" data-gallery="portfolio-gallery" class="glightbox portfolio-lightbox" aria-label="Agrandir l'image"><i class="bi bi-zoom-in"></i></a>
+                    <a href="portfolio-details.html?id=pokemon" title="Voir l'étude de cas" class="portfolio-details-link" aria-label="Voir les détails du projet Site de collection de Pokémon"><i class="bi bi-arrow-right"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div>
+                    <h4>Site de collection de Pokémon</h4>
+                    <p>Application web interactive et responsive de gestion de collection.</p>
+                  </div>
+                  <div class="portfolio-tags">
+                    <span>HTML / CSS</span>
+                    <span>JavaScript</span>
+                  </div>
+                </div>
               </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-design">
-              <img src="assets/img/affiche.PNG" class="img-fluid" alt="Affiches de promotion">
-              <div class="portfolio-info">
-                <h4>Affiches de promotion</h4>
-                <p>Affinity designer / Affinity photo</p>
-                <a href="assets/img/affiche.PNG" title="Affiches de promotion" data-gallery="portfolio-gallery-design" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              <div class="portfolio-card">
+                <div class="portfolio-img">
+                  <img src="assets/img/affiche.PNG" class="img-fluid" alt="Affiche promotionnelle À l'West Fest" loading="lazy">
+                  <div class="portfolio-overlay">
+                    <a href="assets/img/affiche.PNG" title="À l'West Fest — Affiche de promotion" data-gallery="portfolio-gallery" class="glightbox portfolio-lightbox" aria-label="Agrandir l'image"><i class="bi bi-zoom-in"></i></a>
+                    <a href="portfolio-details.html?id=alwest-fest" title="Voir l'étude de cas" class="portfolio-details-link" aria-label="Voir les détails du projet À l'West Fest"><i class="bi bi-arrow-right"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div>
+                    <h4>À l'West Fest — Affiche</h4>
+                    <p>Création visuelle et photomontage pour le festival multimédia de l'IUT.</p>
+                  </div>
+                  <div class="portfolio-tags">
+                    <span>Affinity Designer</span>
+                    <span>Affinity Photo</span>
+                  </div>
+                </div>
               </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-design filter-web">
-              <img src="assets/img/projet3.jpg" class="img-fluid" alt="Campagne de promotion">
-              <div class="portfolio-info">
-                <h4>Campagne de promotion</h4>
-                <p>Réseaux sociaux, Docs</p>
-                <a href="assets/img/projet3.jpg" title="Campagne de promotion" data-gallery="portfolio-gallery-design" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              <div class="portfolio-card">
+                <div class="portfolio-img">
+                  <img src="assets/img/begreen.PNG" class="img-fluid" alt="Campagne de promotion Be-Green (SAÉ 1.06)" loading="lazy">
+                  <div class="portfolio-overlay">
+                    <a href="assets/img/begreen.PNG" title="Be-Green — Campagne de promotion" data-gallery="portfolio-gallery" class="glightbox portfolio-lightbox" aria-label="Agrandir l'image"><i class="bi bi-zoom-in"></i></a>
+                    <a href="portfolio-details.html?id=begreen" title="Voir l'étude de cas" class="portfolio-details-link" aria-label="Voir les détails du projet Be-Green"><i class="bi bi-arrow-right"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div>
+                    <h4>Be-Green — Campagne de promotion</h4>
+                    <p>Stratégie marketing, posts Instagram et emailing pour un projet écologique.</p>
+                  </div>
+                  <div class="portfolio-tags">
+                    <span>Réseaux sociaux</span>
+                    <span>Emailing</span>
+                  </div>
+                </div>
               </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-audit">
-              <img src="assets/img/EPV.jpg" class="img-fluid" alt="Audit de marque">
-              <div class="portfolio-info">
-                <h4>Audit de marque</h4>
-                <p>Gantt Project, LibreOffice</p>
-                <a href="assets/img/EPV.jpg" title="Audit de marque" data-gallery="portfolio-gallery-audit" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              <div class="portfolio-card">
+                <div class="portfolio-img">
+                  <img src="assets/img/EPV.jpg" class="img-fluid" alt="Audit de marque — Label EPV" loading="lazy">
+                  <div class="portfolio-overlay">
+                    <a href="assets/img/EPV.jpg" title="Audit de marque — Label EPV" data-gallery="portfolio-gallery" class="glightbox portfolio-lightbox" aria-label="Agrandir l'image"><i class="bi bi-zoom-in"></i></a>
+                    <a href="portfolio-details.html?id=audit-epv" title="Voir l'étude de cas" class="portfolio-details-link" aria-label="Voir les détails du projet Audit de marque EPV"><i class="bi bi-arrow-right"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div>
+                    <h4>Audit de marque — Label EPV</h4>
+                    <p>Analyse stratégique et planification de projet autour du patrimoine vivant.</p>
+                  </div>
+                  <div class="portfolio-tags">
+                    <span>Gantt Project</span>
+                    <span>Stratégie</span>
+                  </div>
+                </div>
               </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-audiovisuel">
-              <img src="assets/img/film.PNG" class="img-fluid" alt="Court-métrage">
-              <div class="portfolio-info">
-                <h4>Court-métrage</h4>
-                <p>DaVinci Resolve</p>
-                <a href="assets/img/film.PNG" title="Court-métrage" data-gallery="portfolio-gallery-audiovisuel" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              <div class="portfolio-card">
+                <div class="portfolio-img">
+                  <img src="assets/img/film.PNG" class="img-fluid" alt="Affiche du court-métrage La dernière présence" loading="lazy">
+                  <div class="portfolio-overlay">
+                    <a href="assets/img/film.PNG" title="La dernière présence — Court-métrage" data-gallery="portfolio-gallery" class="glightbox portfolio-lightbox" aria-label="Agrandir l'image"><i class="bi bi-zoom-in"></i></a>
+                    <a href="portfolio-details.html?id=court-metrage" title="Voir l'étude de cas" class="portfolio-details-link" aria-label="Voir les détails du projet Court-métrage La dernière présence"><i class="bi bi-arrow-right"></i></a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div>
+                    <h4>La dernière présence</h4>
+                    <p>Court-métrage réalisé en équipe, monté et étalonné sous DaVinci Resolve.</p>
+                  </div>
+                  <div class="portfolio-tags">
+                    <span>DaVinci Resolve</span>
+                    <span>Montage vidéo</span>
+                  </div>
+                </div>
               </div>
             </div><!-- End Portfolio Item -->
 
@@ -145,8 +199,10 @@
 
         </div>
 
-        <div class="text-center mt-5" data-aos="fade-up" data-aos-delay="400">
-          <a href="#portfolio" class="btn btn-primary">View All Case Studies</a>
+        <div class="text-center mt-5" data-aos="fade-up" data-aos-delay="300">
+          <a href="https://github.com/yolma15" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <i class="bi bi-github me-2" aria-hidden="true"></i>Voir plus de code sur GitHub
+          </a>
         </div>
 
       </div>
@@ -156,35 +212,28 @@
   </main>
 
   <footer id="footer" class="footer">
-
     <div class="container">
-
       <div class="social-links d-flex justify-content-center">
-        <a href="https://www.instagram.com/yolma15/" target="_blank"><i class="bi bi-instagram"></i></a>
-        <a href="https://www.linkedin.com/in/mayol-carm%C3%A8s/" target="_blank"><i class="bi bi-linkedin"></i></a>
+        <a href="https://github.com/yolma15" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/mayol-carm%C3%A8s/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="https://www.instagram.com/yolma15/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
       </div>
       <div class="credits">
-        &copy; 2025 Mayol Carmès - Tous droits réservés<br>
-        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+        &copy; <span class="current-year">2026</span> Mayol Carmès — Tous droits réservés<br>
+        Base design par <a href="https://bootstrapmade.com/" target="_blank" rel="noopener noreferrer">BootstrapMade</a>
       </div>
     </div>
-
   </footer>
 
   <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Retour en haut"><i class="bi bi-arrow-up-short"></i></a>
 
   <!-- Preloader -->
   <div id="preloader"></div>
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
